@@ -1,0 +1,9 @@
+{
+  "name": "test-build-vuepress",
+  "installCommand": "npm install",
+  "buildCommand": "vuepress build src",
+  "assets": {
+    "directory": "./src/.vuepress/dist",
+    "notFoundStrategy": "404Page"
+  }
+}
