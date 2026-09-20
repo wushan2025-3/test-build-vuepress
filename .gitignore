@@ -1,4 +1,4 @@
 node_modules
-src/.vitepress/.temp
-src/.vitepress/cache
-src/.vitepress/dist
+src/.vuepress/dist
+src/.vuepress/.cache
+src/.vuepress/.temp
